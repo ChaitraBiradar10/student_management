@@ -1,0 +1,17 @@
+## Build outputs
+bin/
+obj/
+*.user
+.vs/
+
+## Logs
+logs/
+*.log
+
+## Environment secrets
+appsettings.Production.json
+.env
+
+## OS
+.DS_Store
+Thumbs.db
